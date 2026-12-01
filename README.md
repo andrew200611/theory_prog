@@ -147,5 +147,6 @@ $ sipl prove examples/invalid/buggy_power_init.sipl --spec examples/specs/01_pow
   - `03_gcd_euclid_parse_tree.svg`, `03_gcd_euclid_pipeline.html`
 
 ---
+Асистент: використовувався Gemini 4 Neon
 
 
